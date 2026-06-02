@@ -6,8 +6,6 @@
 # Background
 This project grew out of a personal goal — to better understand what it actually takes to land a well-paying data analyst role. By analysing real job posting data, I wanted to figure out which skills are most valued and which ones lead to the best salaries.
 
-The dataset comes from Luke Barousse's [SQL Course](https://lukebarousse.com/sql), and contains information on job titles, salaries, locations, and required skills.
-
 ### The questions I set out to answer:
 
 1. Which data analyst jobs pay the most?
